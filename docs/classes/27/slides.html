@@ -6,10 +6,10 @@
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../../site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.37">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.10.19">
 
-  <title>Math 151 - Calculus II – Taylor Series</title>
+  <title>Math 151 - Calculus II – Applications of Taylor Series</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -19,10 +19,13 @@
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -129,54 +132,35 @@
     <div class="slides">
 
 <section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Taylor Series</h1>
+  <h1 class="title">Applications of Taylor Series</h1>
 
 <div class="quarto-title-authors">
 </div>
 
 </section>
-<section id="applications-taylor-series" class="slide level2">
-<h2>Applications Taylor Series</h2>
-<p>By the end of this lesson, you should be able to:</p>
-<ol type="1">
-<li>Construct binomial series for functions of the form <span class="math inline">\((1+x)^p\)</span>.</li>
-<li>Use known Taylor series to construct series for other functions.</li>
-<li>Apply algebra, substitution, differentiation, and integration to power series.</li>
-<li>Use power series to find solutions to differential equations.</li>
-<li>Use Taylor series to approximate definite integrals that cannot be evaluated using elementary antiderivatives.</li>
-<li>Estimate the error in a series approximation.</li>
-</ol>
-</section>
 <section id="review-taylor-and-maclaurin-series" class="slide level2">
 <h2>Review: Taylor and Maclaurin Series</h2>
 <p>Recall that the <strong>Taylor series</strong> for <span class="math inline">\(f(x)\)</span> centered at <span class="math inline">\(a\)</span> is</p>
 <p><span class="math display">\[
-\boxed{
 \sum_{n=0}^{\infty}
 \frac{f^{(n)}(a)}{n!}(x-a)^n
-}
 \]</span></p>
 <p>A <strong>Maclaurin series</strong> is a Taylor series centered at <span class="math inline">\(a=0\)</span>:</p>
 <p><span class="math display">\[
-\boxed{
 \sum_{n=0}^{\infty}
 \frac{f^{(n)}(0)}{n!}x^n
-}
 \]</span></p>
 <p>When the Taylor series converges to the function, we can use it to represent and approximate that function.</p>
 </section>
 <section id="review-common-maclaurin-series" class="slide level2">
 <h2>Review: Common Maclaurin Series</h2>
-<p><strong>Exponential:</strong></p>
 <p><span class="math display">\[
 e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}
 \]</span></p>
-<p><strong>Sine:</strong></p>
 <p><span class="math display">\[
 \sin x=\sum_{n=0}^{\infty}
 \frac{(-1)^nx^{2n+1}}{(2n+1)!}
 \]</span></p>
-<p><strong>Cosine:</strong></p>
 <p><span class="math display">\[
 \cos x=\sum_{n=0}^{\infty}
 \frac{(-1)^nx^{2n}}{(2n)!}
@@ -185,217 +169,36 @@ e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}
 </section>
 <section id="review-more-maclaurin-series" class="slide level2">
 <h2>Review: More Maclaurin Series</h2>
-<p><strong>Geometric:</strong></p>
 <p><span class="math display">\[
 \frac{1}{1-x}=\sum_{n=0}^{\infty}x^n,
 \qquad |x|&lt;1
 \]</span></p>
-<p><strong>Natural logarithm:</strong></p>
 <p><span class="math display">\[
 \ln(1+x)=
 \sum_{n=1}^{\infty}
 \frac{(-1)^{n+1}x^n}{n},
 \qquad -1&lt;x\leq 1
 \]</span></p>
-<p><strong>Inverse tangent:</strong></p>
+</section>
+<section id="taylor-series-from-taylors-theorem" class="slide level2">
+<h2>Taylor Series from Taylor’s Theorem</h2>
+<p>The <strong>Taylor series</strong> for a function <span class="math inline">\(f(x)\)</span> centered at <span class="math inline">\(a\)</span> is</p>
 <p><span class="math display">\[
-\arctan x=
 \sum_{n=0}^{\infty}
-\frac{(-1)^nx^{2n+1}}{2n+1},
-\qquad -1\leq x\leq 1
+\frac{f^{(n)}(a)}{n!}(x-a)^n
 \]</span></p>
-<p><strong>Question:</strong> How can we use these series to represent other functions?</p>
 </section>
-<section id="working-with-taylor-series" class="slide level2">
-<h2>Working with Taylor Series</h2>
-<p>In Section 6.3, we learned how to calculate Taylor coefficients using derivatives.</p>
-<p>But finding many derivatives can be tedious.</p>
-<p><strong>Alternative strategy:</strong></p>
-<p>Start with a known Taylor series and construct a new one using:</p>
-<ol type="1">
-<li>Algebraic operations</li>
-<li>Substitution</li>
-<li>Differentiation</li>
-<li>Integration</li>
-</ol>
-<p>We will also investigate two applications:</p>
-<ul>
-<li>Solving differential equations</li>
-<li>Evaluating nonelementary integrals</li>
-</ul>
-</section>
-<section id="the-binomial-theorem" class="slide level2">
-<h2>The Binomial Theorem</h2>
-<p>Recall the binomial expansion for a nonnegative integer <span class="math inline">\(m\)</span>:</p>
-<p><span class="math display">\[
-(1+x)^m
-=
-\sum_{n=0}^{m}\binom{m}{n}x^n.
-\]</span></p>
-<p>The binomial coefficients are</p>
-<p><span class="math display">\[
-\binom{m}{n}
-=
-\frac{m!}{n!(m-n)!}.
-\]</span></p>
-<p>For example,</p>
-<p><span class="math display">\[
-(1+x)^3=1+3x+3x^2+x^3.
-\]</span></p>
-<p><strong>Question:</strong> What happens if the exponent is not a nonnegative integer?</p>
-</section>
-<section id="generalized-binomial-coefficients" class="slide level2">
-<h2>Generalized Binomial Coefficients</h2>
-<p>For any real number <span class="math inline">\(p\)</span>, define</p>
-<p><span class="math display">\[
-\binom{p}{0}=1
-\]</span></p>
-<p>and, for <span class="math inline">\(n\geq 1\)</span>,</p>
-<p><span class="math display">\[
-\boxed{
-\binom{p}{n}
-=
-\frac{p(p-1)(p-2)\cdots(p-n+1)}{n!}
-}
-\]</span></p>
-<p>For example,</p>
-<p><span class="math display">\[
-\binom{p}{1}=p
-\]</span></p>
-<p><span class="math display">\[
-\binom{p}{2}=\frac{p(p-1)}{2}
-\]</span></p>
-<p><span class="math display">\[
-\binom{p}{3}=\frac{p(p-1)(p-2)}{6}.
-\]</span></p>
-<p>These coefficients allow us to extend the binomial theorem.</p>
-</section>
-<section id="definition-the-binomial-series" class="slide level2">
-<h2>Definition: The Binomial Series</h2>
-<p>For any real number <span class="math inline">\(p\)</span>,</p>
-<p><span class="math display">\[
-\boxed{
-(1+x)^p=
-\sum_{n=0}^{\infty}\binom{p}{n}x^n
-}
-\]</span></p>
-<p>for <span class="math inline">\(|x|&lt;1\)</span>.</p>
-<p>Expanding:</p>
-<p><span class="math display">\[
-\begin{aligned}
-(1+x)^p={}&amp;1+px\\
-&amp;+\frac{p(p-1)}{2!}x^2\\
-&amp;+\frac{p(p-1)(p-2)}{3!}x^3+\cdots
-\end{aligned}
-\]</span></p>
-<p>For <span class="math inline">\(p\)</span> not a nonnegative integer, the radius of convergence is <span class="math inline">\(R=1\)</span>.</p>
-<p>Convergence at the endpoints depends on <span class="math inline">\(p\)</span>.</p>
-</section>
-<section id="example-1-a-binomial-series" class="slide level2">
-<h2>Example 1: A Binomial Series</h2>
-<p>Find the Maclaurin series for</p>
-<p><span class="math display">\[
-f(x)=\sqrt{1+x}.
-\]</span></p>
-<p>Determine its radius of convergence.</p>
-<p><strong>Strategy:</strong></p>
-<ol type="1">
-<li>Rewrite the function as <span class="math inline">\((1+x)^p\)</span>.</li>
-<li>Identify <span class="math inline">\(p\)</span>.</li>
-<li>Compute the first four binomial coefficients.</li>
-<li>Write the first four nonzero terms.</li>
-<li>Express the result using sigma notation.</li>
-</ol>
-</section>
-<section id="example-2-a-binomial-series" class="slide level2">
-<h2>Example 2: A Binomial Series</h2>
-<p>Find the Maclaurin series for</p>
-<p><span class="math display">\[
-f(x)=\frac{1}{\sqrt{1+x}}.
-\]</span></p>
-<p>Determine its radius of convergence.</p>
-<p><strong>Questions:</strong></p>
-<ol type="1">
-<li>What value of <span class="math inline">\(p\)</span> should we use?</li>
-<li>What are the first four terms?</li>
-<li>How do the coefficients compare with those for <span class="math inline">\(\sqrt{1+x}\)</span>?</li>
-</ol>
-</section>
-<section id="example-3-approximating-with-a-binomial-series" class="slide level2">
-<h2>Example 3: Approximating with a Binomial Series</h2>
-<p>Use the third-degree Maclaurin polynomial for</p>
-<p><span class="math display">\[
-f(x)=\sqrt{1+x}
-\]</span></p>
-<p>to approximate</p>
-<p><span class="math display">\[
-\sqrt{1.2}.
-\]</span></p>
-<p><strong>Questions:</strong></p>
-<ol type="1">
-<li>What value of <span class="math inline">\(x\)</span> corresponds to <span class="math inline">\(\sqrt{1.2}\)</span>?</li>
-<li>What approximation does <span class="math inline">\(P_3(x)\)</span> give?</li>
-<li>How can Taylor’s theorem be used to bound the error?</li>
-</ol>
-</section>
-<section id="activity-the-binomial-series-factory" class="slide level2">
-<h2>Activity: The Binomial Series Factory</h2>
-<p>Find the first four nonzero terms of the Maclaurin series for:</p>
-<ol type="1">
-<li><p><span class="math inline">\(\displaystyle f(x)=(1+x)^{-2}\)</span></p></li>
-<li><p><span class="math inline">\(\displaystyle g(x)=(1+x)^{1/3}\)</span></p></li>
-<li><p><span class="math inline">\(\displaystyle h(x)=(1-2x)^{-1/2}\)</span></p></li>
-</ol>
-<p>For each function:</p>
-<ul>
-<li>Identify the exponent <span class="math inline">\(p\)</span>.</li>
-<li>Find the coefficients.</li>
-<li>Determine the radius of convergence.</li>
-</ul>
-</section>
-<section id="constructing-new-taylor-series" class="slide level2">
-<h2>Constructing New Taylor Series</h2>
+<section id="substitution-in-taylor-series" class="slide level2">
+<h2>Substitution in Taylor Series</h2>
 <p>Suppose</p>
 <p><span class="math display">\[
 f(x)=\sum_{n=0}^{\infty}c_nx^n.
 \]</span></p>
 <p>We can replace <span class="math inline">\(x\)</span> by another expression, such as <span class="math inline">\(bx^m\)</span>:</p>
 <p><span class="math display">\[
-\boxed{
 f(bx^m)=
 \sum_{n=0}^{\infty}c_nb^nx^{mn}
-}
 \]</span></p>
-<p><strong>Important:</strong></p>
-<p>The resulting series is valid whenever the substituted expression lies in the interval where the original series represents <span class="math inline">\(f\)</span>.</p>
-</section>
-<section id="example-4-substitution-into-a-known-series" class="slide level2">
-<h2>Example 4: Substitution into a Known Series</h2>
-<p>Find the Maclaurin series for</p>
-<p><span class="math display">\[
-f(x)=e^{-x^2}.
-\]</span></p>
-<p><strong>Strategy:</strong></p>
-<ol type="1">
-<li>Start with the Maclaurin series for <span class="math inline">\(e^x\)</span>.</li>
-<li>Replace <span class="math inline">\(x\)</span> with <span class="math inline">\(-x^2\)</span>.</li>
-<li>Simplify the general term.</li>
-<li>Determine the radius of convergence.</li>
-</ol>
-</section>
-<section id="example-5-substitution-into-a-known-series" class="slide level2">
-<h2>Example 5: Substitution into a Known Series</h2>
-<p>Find a Maclaurin series representation for</p>
-<p><span class="math display">\[
-f(x)=\sin(x^2).
-\]</span></p>
-<p><strong>Questions:</strong></p>
-<ol type="1">
-<li>What known series should we use?</li>
-<li>How do the exponents change after substitution?</li>
-<li>What are the first four nonzero terms?</li>
-<li>What is the radius of convergence?</li>
-</ol>
 </section>
 <section id="differentiating-known-taylor-series" class="slide level2">
 <h2>Differentiating Known Taylor Series</h2>
@@ -405,14 +208,10 @@ f(x)=\sum_{n=0}^{\infty}c_nx^n
 \]</span></p>
 <p>can be differentiated term by term inside its radius of convergence:</p>
 <p><span class="math display">\[
-\boxed{
 f'(x)=
 \sum_{n=1}^{\infty}nc_nx^{n-1}
-}
 \]</span></p>
 <p>The differentiated series has the same radius of convergence.</p>
-<p><strong>Question:</strong></p>
-<p>When would differentiation be easier than computing Taylor coefficients directly?</p>
 </section>
 <section id="example-6-differentiating-a-known-series" class="slide level2">
 <h2>Example 6: Differentiating a Known Series</h2>
@@ -425,268 +224,189 @@ f'(x)=
 <p><span class="math display">\[
 f(x)=\frac{1}{(1-x)^3}.
 \]</span></p>
-<p><strong>Strategy:</strong></p>
-<ol type="1">
-<li>Differentiate the geometric series.</li>
-<li>Differentiate a second time.</li>
-<li>Adjust the constant factor.</li>
-<li>Determine the interval of convergence.</li>
-</ol>
 </section>
 <section id="integrating-known-taylor-series" class="slide level2">
 <h2>Integrating Known Taylor Series</h2>
 <p>Recall that a power series can be integrated term by term:</p>
 <p><span class="math display">\[
-\boxed{
 \int\sum_{n=0}^{\infty}c_nx^n\,dx
 =
 C+\sum_{n=0}^{\infty}
 \frac{c_nx^{n+1}}{n+1}
-}
 \]</span></p>
 <p>This is valid inside the original radius of convergence.</p>
-<p><strong>Why is this useful?</strong></p>
-<p>Some functions do not have antiderivatives that can be expressed using elementary functions.</p>
-<p>Power series give us another way to work with these integrals.</p>
+</section>
+<section id="example-integrating-e-x2" class="slide level2">
+<h2>Example: Integrating <span class="math inline">\(e^{-x^2}\)</span></h2>
+<p>Find <span class="math inline">\(\int e^{-x^2}\,dx\)</span>.</p>
+<p>Recall the Maclaurin series</p>
+<p><span class="math inline">\(e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}\)</span>.</p>
+<div class="fragment">
+<p><span class="math display">\[
+\int e^{-x^2}\,dx
+=x-\frac{x^3}{3}+\frac{x^5}{10}-\frac{x^7}{42}+\cdots+C
+\]</span></p>
+</div>
+</section>
+<section id="what-is-a-differential-equation" class="slide level2">
+<h2>What Is a Differential Equation?</h2>
+<p>A <strong>differential equation</strong> is an equation involving an unknown function and one or more of its derivatives.</p>
+<p>For example,</p>
+<ul>
+<li><span class="math inline">\(f'(x)=2x\)</span></li>
+<li><span class="math inline">\(f'(x)=f(x)\)</span></li>
+<li><span class="math inline">\(f''(x)=-f(x)\)</span></li>
+</ul>
+<p>A <strong>solution</strong> is a function that makes the differential equation true.</p>
+</section>
+<section id="familiar-functions-as-solutions-to-differential-equations" class="slide level2">
+<h2>Familiar Functions as Solutions to Differential Equations</h2>
+<p>Many familiar functions are solutions to differential equations.</p>
+<ul>
+<li><p><strong>Exponential function:</strong> <span class="math inline">\(f(x)=e^x\)</span></p>
+<p><span class="math inline">\(f'(x)=f(x)\)</span>, with <span class="math inline">\(f(0)=1\)</span></p></li>
+<li><p><strong>Sine function:</strong> <span class="math inline">\(f(x)=\sin x\)</span></p>
+<p><span class="math inline">\(f''(x)=-f(x)\)</span>, with <span class="math inline">\(f(0)=0\)</span> and <span class="math inline">\(f'(0)=1\)</span></p></li>
+<li><p><strong>Cosine function:</strong> <span class="math inline">\(f(x)=\cos x\)</span></p>
+<p><span class="math inline">\(f''(x)=-f(x)\)</span>, with <span class="math inline">\(f(0)=1\)</span> and <span class="math inline">\(f'(0)=0\)</span></p></li>
+</ul>
+<p><strong>Key idea:</strong> We can use power series to find solutions to differential equations, even when the solutions are not familiar functions.</p>
 </section>
 <section id="solving-differential-equations-with-power-series" class="slide level2">
 <h2>Solving Differential Equations with Power Series</h2>
-<p>Consider a differential equation involving an unknown function <span class="math inline">\(y(x)\)</span>.</p>
-<p>Suppose its solution can be represented by</p>
+<p>Use power series to find the function <span class="math inline">\(f(x)\)</span> that satisfies</p>
 <p><span class="math display">\[
-\boxed{
-y(x)=\sum_{n=0}^{\infty}a_nx^n
-}
+y''=xy
 \]</span></p>
-<p>Then</p>
-<p><span class="math display">\[
-y'(x)=\sum_{n=1}^{\infty}na_nx^{n-1}
-\]</span></p>
-<p>and</p>
-<p><span class="math display">\[
-y''(x)=\sum_{n=2}^{\infty}n(n-1)a_nx^{n-2}.
-\]</span></p>
-<p>We can substitute these series into the differential equation and determine the coefficients.</p>
+<p>So we want to find <span class="math inline">\(f\)</span> so that <span class="math inline">\(f''(x)=xf(x)\)</span></p>
+<p>Inital conditions: <span class="math inline">\(f(0)=0\)</span> and <span class="math inline">\(f'(x)=1\)</span>.</p>
 </section>
-<section id="strategy-power-series-solutions" class="slide level2">
-<h2>Strategy: Power Series Solutions</h2>
-<p>To solve a differential equation using a power series:</p>
-<ol type="1">
-<li><p>Assume a solution of the form</p>
+<section id="solving-using-power-series" class="slide level2">
+<h2>Solving using Power Series</h2>
+<p>If <span class="math inline">\(f(x)= \sum_{n=0}^\infty a_n x^n\)</span>, then</p>
 <p><span class="math display">\[
-y(x)=\sum_{n=0}^{\infty}a_nx^n.
-\]</span></p></li>
-<li><p>Differentiate the series as needed.</p></li>
-<li><p>Substitute into the differential equation.</p></li>
-<li><p>Rewrite using matching powers of <span class="math inline">\(x\)</span>.</p></li>
-<li><p>Equate coefficients and solve for the <span class="math inline">\(a_n\)</span>.</p></li>
-<li><p>Use initial conditions to determine unknown coefficients.</p></li>
-</ol>
+xf(x)=\sum_{n=0}^\infty a_n x^{n+1}
+\]</span></p>
+<p><span class="math display">\[
+f''(x)=\sum_{n=2}^\infty n(n-1)a_n x^{n-2}
+\]</span></p>
 </section>
-<section id="example-7-a-power-series-solution" class="slide level2">
-<h2>Example 7: A Power Series Solution</h2>
-<p>Use power series to solve the initial-value problem</p>
-<p><span class="math display">\[
-y'=y,\qquad y(0)=1.
-\]</span></p>
-<p><strong>Questions:</strong></p>
-<ol type="1">
-<li>Write <span class="math inline">\(y\)</span> and <span class="math inline">\(y'\)</span> as power series.</li>
-<li>How can we rewrite both series using powers of <span class="math inline">\(x^n\)</span>?</li>
-<li>What equation relates <span class="math inline">\(a_{n+1}\)</span> to <span class="math inline">\(a_n\)</span>?</li>
-<li>What does the initial condition tell us?</li>
-<li>Do you recognize the resulting series?</li>
-</ol>
+<section id="coeffient-of-xn" class="slide level2">
+<h2>Coeffient of <span class="math inline">\(x^n\)</span></h2>
+<p>in <span class="math inline">\(xf(x)\)</span>, coefficient of <span class="math inline">\(x^n\)</span> is <span class="math inline">\(a_{n-1}\)</span></p>
+<p>in <span class="math inline">\(f''(x)\)</span>, coefficient of <span class="math inline">\(x^n\)</span> is <span class="math inline">\((n+2)(n+1)a_{n+2}\)</span></p>
+<p>so <span class="math inline">\(a_{n-1}=(n+2)(n+1)a_{n+2}\)</span> or <span class="math inline">\(a_{n+2}=\frac{a_{n-1}}{(n+2)(n+1)}\)</span></p>
 </section>
-<section id="example-8-a-new-differential-equation" class="slide level2">
-<h2>Example 8: A New Differential Equation</h2>
-<p>Find a power series solution for</p>
-<p><span class="math display">\[
-y'=xy,\qquad y(0)=1.
-\]</span></p>
-<p><strong>Strategy:</strong></p>
-<ol type="1">
-<li>Assume <span class="math inline">\(y=\sum_{n=0}^{\infty}a_nx^n\)</span>.</li>
-<li>Find the series for <span class="math inline">\(y'\)</span> and <span class="math inline">\(xy\)</span>.</li>
-<li>Match the coefficients of like powers.</li>
-<li>Find the first six coefficients.</li>
-<li>Write the first several nonzero terms of <span class="math inline">\(y(x)\)</span>.</li>
-</ol>
-<p>Can you identify the function represented by this series?</p>
+<section id="finding-the-coefficients-a_n" class="slide level2">
+<h2>Finding the Coefficients <span class="math inline">\(a_n\)</span></h2>
+<p>Since <span class="math inline">\(a_2=0\)</span> and <span class="math inline">\(a_{n+2}=\frac{a_{n-1}}{(n+2)(n+1)}\)</span> for <span class="math inline">\(n\geq 1\)</span>:</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(n\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(a_n\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(a_0\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(1\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(a_1\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(2\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(0\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(3\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{a_0}{6}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(4\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{a_1}{12}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div><div class="column" style="width:50%;">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: center;"><span class="math inline">\(n\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(a_n\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(5\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(0\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(6\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{a_0}{180}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(7\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{a_1}{504}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(8\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(0\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(9\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\frac{a_0}{12960}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div></div>
+<p><span class="math inline">\(a_0\)</span> and <span class="math inline">\(a_1\)</span> are arbitrary constants.</p>
 </section>
-<section id="example-9-a-second-order-equation" class="slide level2">
-<h2>Example 9: A Second-Order Equation</h2>
-<p>Consider Airy’s equation:</p>
+<section id="writing-the-power-series-solution" class="slide level2">
+<h2>Writing the Power Series Solution</h2>
+<p>Recall that <span class="math inline">\(f(x)=\sum_{n=0}^{\infty}a_nx^n\)</span>.</p>
+<p>Substituting the coefficients, the first six nonzero terms are</p>
 <p><span class="math display">\[
-y''-xy=0.
+f(x)=a_0+a_1x+\frac{a_0}{6}x^3+\frac{a_1}{12}x^4+\frac{a_0}{180}x^6+\frac{a_1}{504}x^7+\cdots
 \]</span></p>
-<p>Suppose</p>
+<p>Grouping terms involving <span class="math inline">\(a_0\)</span> and <span class="math inline">\(a_1\)</span> gives</p>
 <p><span class="math display">\[
-y(x)=\sum_{n=0}^{\infty}a_nx^n.
+f(x)=a_0\left(1+\frac{x^3}{6}+\frac{x^6}{180}+\cdots\right)+a_1\left(x+\frac{x^4}{12}+\frac{x^7}{504}+\cdots\right)
 \]</span></p>
-<p><strong>Questions:</strong></p>
-<ol type="1">
-<li>Write power series for <span class="math inline">\(y''\)</span> and <span class="math inline">\(xy\)</span>.</li>
-<li>Substitute into the differential equation.</li>
-<li>Match coefficients of equal powers of <span class="math inline">\(x\)</span>.</li>
-<li>Obtain a recurrence relation for the coefficients.</li>
-</ol>
-<p>What information would initial conditions provide?</p>
 </section>
-<section id="evaluating-nonelementary-integrals" class="slide level2">
-<h2>Evaluating Nonelementary Integrals</h2>
-<p>Some functions have antiderivatives that cannot be expressed in terms of elementary functions.</p>
-<p>For example,</p>
-<p><span class="math display">\[
-\int e^{-x^2}\,dx.
-\]</span></p>
-<p>Our usual integration techniques do not produce an elementary antiderivative.</p>
-<p><strong>Alternative approach:</strong></p>
-<ol type="1">
-<li>Represent the integrand as a power series.</li>
-<li>Integrate term by term.</li>
-<li>Use a finite number of terms to approximate a definite integral.</li>
-</ol>
+<section id="particular-solution" class="slide level2">
+<h2>Particular Solution</h2>
+<p>I want a solution where <span class="math inline">\(f(0)=0\)</span> and <span class="math inline">\(f'(x)=1\)</span>, so <span class="math inline">\(a_0=0\)</span> and <span class="math inline">\(a_1=1\)</span>.</p>
+<p>so <span class="math inline">\(f(x)=x+\frac{x^4}{12}+\frac{x^7}{504}+\cdots\)</span></p>
+<p>How good is the approximation of <span class="math inline">\(f(x)\approx x+\frac{x^4}{12}+\frac{x^7}{504}\)</span> around 0?</p>
 </section>
-<section id="example-10-integrating-a-taylor-series" class="slide level2">
-<h2>Example 10: Integrating a Taylor Series</h2>
-<p>Find a power series representation for</p>
+<section id="error-estimate-taylors-remainder-theorem" class="slide level2">
+<h2>Error Estimate: Taylor’s Remainder Theorem</h2>
+<p>Our approximation is</p>
+<p><span class="math inline">\(P_9(x)=x+\frac{x^4}{12}+\frac{x^7}{504}\)</span></p>
+<p>Taylor’s Remainder Theorem says</p>
+<p><span class="math inline">\(|f(x)-P_9(x)|\leq \frac{M}{10!}|x|^{10}\)</span></p>
+<p>where <span class="math inline">\(|f^{(10)}(t)|\leq M\)</span> for all <span class="math inline">\(t\)</span> between <span class="math inline">\(0\)</span> and <span class="math inline">\(x\)</span>.</p>
+<p>Since <span class="math inline">\(10!=3,628,800\)</span>, we have</p>
 <p><span class="math display">\[
-\int e^{-x^2}\,dx.
+|f(x)-P_9(x)|\leq \frac{M}{3,628,800}|x|^{10}
 \]</span></p>
-<p><strong>Strategy:</strong></p>
-<ol type="1">
-<li><p>Start with</p>
-<p><span class="math display">\[
-e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}.
-\]</span></p></li>
-<li><p>Replace <span class="math inline">\(x\)</span> with <span class="math inline">\(-x^2\)</span>.</p></li>
-<li><p>Integrate the resulting series term by term.</p></li>
-<li><p>Write the answer using sigma notation.</p></li>
-</ol>
 </section>
-<section id="example-11-approximating-a-definite-integral" class="slide level2">
-<h2>Example 11: Approximating a Definite Integral</h2>
-<p>Use a Maclaurin series to approximate</p>
+<section id="how-good-is-this-estimate" class="slide level2">
+<h2>How good is this estimate?</h2>
+<p>We can use the differential equation to show <span class="math inline">\(M\le 302\)</span> on <span class="math inline">\([-1,1]\)</span>.</p>
+<p>Using <span class="math inline">\(M=302\)</span> and <span class="math inline">\(|x|\leq 1\)</span>,</p>
 <p><span class="math display">\[
-\int_0^{1/2}e^{-x^2}\,dx.
+|f(x)-P_9(x)|\leq \frac{302}{10!}
+\approx 0.00008322
 \]</span></p>
-<p><strong>Questions:</strong></p>
-<ol type="1">
-<li>What is the Maclaurin series for <span class="math inline">\(e^{-x^2}\)</span>?</li>
-<li>What series results from integrating term by term?</li>
-<li>What approximation do the first four terms give?</li>
-<li>How can we bound the error using the Alternating Series Estimation Theorem?</li>
-</ol>
-</section>
-<section id="error-in-a-series-approximation" class="slide level2">
-<h2>Error in a Series Approximation</h2>
-<p>Suppose</p>
-<p><span class="math display">\[
-S=\sum_{n=0}^{\infty}(-1)^nb_n
-\]</span></p>
-<p>is an alternating series with <span class="math inline">\(b_n&gt;0\)</span>, decreasing to zero.</p>
-<p>If we approximate using the partial sum</p>
-<p><span class="math display">\[
-S_N=\sum_{n=0}^{N}(-1)^nb_n,
-\]</span></p>
-<p>then</p>
-<p><span class="math display">\[
-\boxed{
-|S-S_N|\leq b_{N+1}
-}
-\]</span></p>
-<p>The error is at most the magnitude of the first omitted term.</p>
-<p><strong>Important:</strong> We must verify the conditions of the Alternating Series Estimation Theorem.</p>
-</section>
-<section id="example-12-accuracy-of-an-integral-approximation" class="slide level2">
-<h2>Example 12: Accuracy of an Integral Approximation</h2>
-<p>Consider</p>
-<p><span class="math display">\[
-I=\int_0^{1}e^{-x^2}\,dx.
-\]</span></p>
-<p>Use the power series for <span class="math inline">\(e^{-x^2}\)</span> to determine how many terms are needed to approximate <span class="math inline">\(I\)</span> with error less than</p>
-<p><span class="math display">\[
-10^{-5}.
-\]</span></p>
-<p><strong>Questions:</strong></p>
-<ol type="1">
-<li>What is the general term of the integrated series?</li>
-<li>Does the resulting numerical series satisfy the alternating series conditions?</li>
-<li>How many terms guarantee the required accuracy?</li>
-</ol>
-</section>
-<section id="application-probability" class="slide level2">
-<h2>Application: Probability</h2>
-<p>The standard normal density function is</p>
-<p><span class="math display">\[
-\phi(x)=
-\frac{1}{\sqrt{2\pi}}e^{-x^2/2}.
-\]</span></p>
-<p>For a standard normal random variable <span class="math inline">\(Z\)</span>,</p>
-<p><span class="math display">\[
-P(a\leq Z\leq b)
-=
-\frac{1}{\sqrt{2\pi}}
-\int_a^b e^{-x^2/2}\,dx.
-\]</span></p>
-<p>Because the antiderivative is nonelementary, we can use a power series to approximate this probability.</p>
-<p><strong>Question:</strong></p>
-<p>How could we obtain a series for <span class="math inline">\(e^{-x^2/2}\)</span>?</p>
-</section>
-<section id="activity-the-taylor-series-toolbox" class="slide level2">
-<h2>Activity: The Taylor Series Toolbox</h2>
-<p>Work in groups to solve the following problems.</p>
-<p><strong>Part A: Constructing a Series</strong></p>
-<p>Find the first four nonzero terms of the Maclaurin series for</p>
-<p><span class="math display">\[
-f(x)=e^{-2x^2}.
-\]</span></p>
-<p><strong>Part B: Integrating a Series</strong></p>
-<p>Use your result to approximate</p>
-<p><span class="math display">\[
-\int_0^{1/2}e^{-2x^2}\,dx.
-\]</span></p>
-<p><strong>Part C: Error</strong></p>
-<p>Determine an upper bound on the error from using the first four terms.</p>
-</section>
-<section id="summary-working-with-taylor-series" class="slide level2">
-<h2>Summary: Working with Taylor Series</h2>
-<p>We can use known Taylor series to construct new representations through:</p>
-<ol type="1">
-<li>The binomial series</li>
-<li>Substitution and algebra</li>
-<li>Term-by-term differentiation</li>
-<li>Term-by-term integration</li>
-</ol>
-<p>We can also use power series to:</p>
-<ul>
-<li>Find solutions to differential equations.</li>
-<li>Approximate nonelementary integrals.</li>
-<li>Estimate approximation errors.</li>
-</ul>
-<p>Power series extend the techniques available to us beyond elementary algebra and integration.</p>
-</section>
-<section id="exit-ticket" class="slide level2">
-<h2>Exit Ticket</h2>
-<ol type="1">
-<li><p>Find the first four nonzero terms of the binomial series for</p>
-<p><span class="math display">\[
-f(x)=\frac{1}{\sqrt{1-x}}.
-\]</span></p></li>
-<li><p>Find a power series representation for</p>
-<p><span class="math display">\[
-\int e^{-x^2}\,dx.
-\]</span></p></li>
-<li><p>Use the first three nonzero terms to approximate</p>
-<p><span class="math display">\[
-\int_0^{1/2}e^{-x^2}\,dx.
-\]</span></p></li>
-<li><p>Explain how a power series can be used to solve a differential equation.</p></li>
-</ol>
-</section>
-<section class="slide level2">
-
+<p>Since <span class="math inline">\(0.00008322 &lt; 0.0001\)</span>,</p>
+<p>Our approximation has an error less than <span class="math inline">\(0.0001\)</span> everywhere on <span class="math inline">\([-1,1]\)</span>.**</p>
+<p>So we have 3-decimal-place absolute accuracy.</p>
 
 
 </section>

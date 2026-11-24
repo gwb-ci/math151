@@ -8416,228 +8416,213 @@
     ]
   },
   {
-    "objectID": "classes/27/slides.html#applications-taylor-series",
-    "href": "classes/27/slides.html#applications-taylor-series",
-    "title": "Taylor Series",
-    "section": "Applications Taylor Series",
-    "text": "Applications Taylor Series\nBy the end of this lesson, you should be able to:\n\nConstruct binomial series for functions of the form \\((1+x)^p\\).\nUse known Taylor series to construct series for other functions.\nApply algebra, substitution, differentiation, and integration to power series.\nUse power series to find solutions to differential equations.\nUse Taylor series to approximate definite integrals that cannot be evaluated using elementary antiderivatives.\nEstimate the error in a series approximation."
-  },
-  {
     "objectID": "classes/27/slides.html#review-taylor-and-maclaurin-series",
     "href": "classes/27/slides.html#review-taylor-and-maclaurin-series",
-    "title": "Taylor Series",
+    "title": "Applications of Taylor Series",
     "section": "Review: Taylor and Maclaurin Series",
-    "text": "Review: Taylor and Maclaurin Series\nRecall that the Taylor series for \\(f(x)\\) centered at \\(a\\) is\n\\[\n\\boxed{\n\\sum_{n=0}^{\\infty}\n\\frac{f^{(n)}(a)}{n!}(x-a)^n\n}\n\\]\nA Maclaurin series is a Taylor series centered at \\(a=0\\):\n\\[\n\\boxed{\n\\sum_{n=0}^{\\infty}\n\\frac{f^{(n)}(0)}{n!}x^n\n}\n\\]\nWhen the Taylor series converges to the function, we can use it to represent and approximate that function."
+    "text": "Review: Taylor and Maclaurin Series\nRecall that the Taylor series for \\(f(x)\\) centered at \\(a\\) is\n\\[\n\\sum_{n=0}^{\\infty}\n\\frac{f^{(n)}(a)}{n!}(x-a)^n\n\\]\nA Maclaurin series is a Taylor series centered at \\(a=0\\):\n\\[\n\\sum_{n=0}^{\\infty}\n\\frac{f^{(n)}(0)}{n!}x^n\n\\]\nWhen the Taylor series converges to the function, we can use it to represent and approximate that function.",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
     "objectID": "classes/27/slides.html#review-common-maclaurin-series",
     "href": "classes/27/slides.html#review-common-maclaurin-series",
-    "title": "Taylor Series",
+    "title": "Applications of Taylor Series",
     "section": "Review: Common Maclaurin Series",
-    "text": "Review: Common Maclaurin Series\nExponential:\n\\[\ne^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}\n\\]\nSine:\n\\[\n\\sin x=\\sum_{n=0}^{\\infty}\n\\frac{(-1)^nx^{2n+1}}{(2n+1)!}\n\\]\nCosine:\n\\[\n\\cos x=\\sum_{n=0}^{\\infty}\n\\frac{(-1)^nx^{2n}}{(2n)!}\n\\]\nThese representations are valid for all real \\(x\\)."
+    "text": "Review: Common Maclaurin Series\n\\[\ne^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}\n\\]\n\\[\n\\sin x=\\sum_{n=0}^{\\infty}\n\\frac{(-1)^nx^{2n+1}}{(2n+1)!}\n\\]\n\\[\n\\cos x=\\sum_{n=0}^{\\infty}\n\\frac{(-1)^nx^{2n}}{(2n)!}\n\\]\nThese representations are valid for all real \\(x\\).",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
     "objectID": "classes/27/slides.html#review-more-maclaurin-series",
     "href": "classes/27/slides.html#review-more-maclaurin-series",
-    "title": "Taylor Series",
+    "title": "Applications of Taylor Series",
     "section": "Review: More Maclaurin Series",
-    "text": "Review: More Maclaurin Series\nGeometric:\n\\[\n\\frac{1}{1-x}=\\sum_{n=0}^{\\infty}x^n,\n\\qquad |x|&lt;1\n\\]\nNatural logarithm:\n\\[\n\\ln(1+x)=\n\\sum_{n=1}^{\\infty}\n\\frac{(-1)^{n+1}x^n}{n},\n\\qquad -1&lt;x\\leq 1\n\\]\nInverse tangent:\n\\[\n\\arctan x=\n\\sum_{n=0}^{\\infty}\n\\frac{(-1)^nx^{2n+1}}{2n+1},\n\\qquad -1\\leq x\\leq 1\n\\]\nQuestion: How can we use these series to represent other functions?"
+    "text": "Review: More Maclaurin Series\n\\[\n\\frac{1}{1-x}=\\sum_{n=0}^{\\infty}x^n,\n\\qquad |x|&lt;1\n\\]\n\\[\n\\ln(1+x)=\n\\sum_{n=1}^{\\infty}\n\\frac{(-1)^{n+1}x^n}{n},\n\\qquad -1&lt;x\\leq 1\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#working-with-taylor-series",
-    "href": "classes/27/slides.html#working-with-taylor-series",
-    "title": "Taylor Series",
-    "section": "Working with Taylor Series",
-    "text": "Working with Taylor Series\nIn Section 6.3, we learned how to calculate Taylor coefficients using derivatives.\nBut finding many derivatives can be tedious.\nAlternative strategy:\nStart with a known Taylor series and construct a new one using:\n\nAlgebraic operations\nSubstitution\nDifferentiation\nIntegration\n\nWe will also investigate two applications:\n\nSolving differential equations\nEvaluating nonelementary integrals"
+    "objectID": "classes/27/slides.html#taylor-series-from-taylors-theorem",
+    "href": "classes/27/slides.html#taylor-series-from-taylors-theorem",
+    "title": "Applications of Taylor Series",
+    "section": "Taylor Series from Taylor’s Theorem",
+    "text": "Taylor Series from Taylor’s Theorem\nThe Taylor series for a function \\(f(x)\\) centered at \\(a\\) is\n\\[\n\\sum_{n=0}^{\\infty}\n\\frac{f^{(n)}(a)}{n!}(x-a)^n\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#the-binomial-theorem",
-    "href": "classes/27/slides.html#the-binomial-theorem",
-    "title": "Taylor Series",
-    "section": "The Binomial Theorem",
-    "text": "The Binomial Theorem\nRecall the binomial expansion for a nonnegative integer \\(m\\):\n\\[\n(1+x)^m\n=\n\\sum_{n=0}^{m}\\binom{m}{n}x^n.\n\\]\nThe binomial coefficients are\n\\[\n\\binom{m}{n}\n=\n\\frac{m!}{n!(m-n)!}.\n\\]\nFor example,\n\\[\n(1+x)^3=1+3x+3x^2+x^3.\n\\]\nQuestion: What happens if the exponent is not a nonnegative integer?"
-  },
-  {
-    "objectID": "classes/27/slides.html#generalized-binomial-coefficients",
-    "href": "classes/27/slides.html#generalized-binomial-coefficients",
-    "title": "Taylor Series",
-    "section": "Generalized Binomial Coefficients",
-    "text": "Generalized Binomial Coefficients\nFor any real number \\(p\\), define\n\\[\n\\binom{p}{0}=1\n\\]\nand, for \\(n\\geq 1\\),\n\\[\n\\boxed{\n\\binom{p}{n}\n=\n\\frac{p(p-1)(p-2)\\cdots(p-n+1)}{n!}\n}\n\\]\nFor example,\n\\[\n\\binom{p}{1}=p\n\\]\n\\[\n\\binom{p}{2}=\\frac{p(p-1)}{2}\n\\]\n\\[\n\\binom{p}{3}=\\frac{p(p-1)(p-2)}{6}.\n\\]\nThese coefficients allow us to extend the binomial theorem."
-  },
-  {
-    "objectID": "classes/27/slides.html#definition-the-binomial-series",
-    "href": "classes/27/slides.html#definition-the-binomial-series",
-    "title": "Taylor Series",
-    "section": "Definition: The Binomial Series",
-    "text": "Definition: The Binomial Series\nFor any real number \\(p\\),\n\\[\n\\boxed{\n(1+x)^p=\n\\sum_{n=0}^{\\infty}\\binom{p}{n}x^n\n}\n\\]\nfor \\(|x|&lt;1\\).\nExpanding:\n\\[\n\\begin{aligned}\n(1+x)^p={}&1+px\\\\\n&+\\frac{p(p-1)}{2!}x^2\\\\\n&+\\frac{p(p-1)(p-2)}{3!}x^3+\\cdots\n\\end{aligned}\n\\]\nFor \\(p\\) not a nonnegative integer, the radius of convergence is \\(R=1\\).\nConvergence at the endpoints depends on \\(p\\)."
-  },
-  {
-    "objectID": "classes/27/slides.html#example-1-a-binomial-series",
-    "href": "classes/27/slides.html#example-1-a-binomial-series",
-    "title": "Taylor Series",
-    "section": "Example 1: A Binomial Series",
-    "text": "Example 1: A Binomial Series\nFind the Maclaurin series for\n\\[\nf(x)=\\sqrt{1+x}.\n\\]\nDetermine its radius of convergence.\nStrategy:\n\nRewrite the function as \\((1+x)^p\\).\nIdentify \\(p\\).\nCompute the first four binomial coefficients.\nWrite the first four nonzero terms.\nExpress the result using sigma notation."
-  },
-  {
-    "objectID": "classes/27/slides.html#example-2-a-binomial-series",
-    "href": "classes/27/slides.html#example-2-a-binomial-series",
-    "title": "Taylor Series",
-    "section": "Example 2: A Binomial Series",
-    "text": "Example 2: A Binomial Series\nFind the Maclaurin series for\n\\[\nf(x)=\\frac{1}{\\sqrt{1+x}}.\n\\]\nDetermine its radius of convergence.\nQuestions:\n\nWhat value of \\(p\\) should we use?\nWhat are the first four terms?\nHow do the coefficients compare with those for \\(\\sqrt{1+x}\\)?"
-  },
-  {
-    "objectID": "classes/27/slides.html#example-3-approximating-with-a-binomial-series",
-    "href": "classes/27/slides.html#example-3-approximating-with-a-binomial-series",
-    "title": "Taylor Series",
-    "section": "Example 3: Approximating with a Binomial Series",
-    "text": "Example 3: Approximating with a Binomial Series\nUse the third-degree Maclaurin polynomial for\n\\[\nf(x)=\\sqrt{1+x}\n\\]\nto approximate\n\\[\n\\sqrt{1.2}.\n\\]\nQuestions:\n\nWhat value of \\(x\\) corresponds to \\(\\sqrt{1.2}\\)?\nWhat approximation does \\(P_3(x)\\) give?\nHow can Taylor’s theorem be used to bound the error?"
-  },
-  {
-    "objectID": "classes/27/slides.html#activity-the-binomial-series-factory",
-    "href": "classes/27/slides.html#activity-the-binomial-series-factory",
-    "title": "Taylor Series",
-    "section": "Activity: The Binomial Series Factory",
-    "text": "Activity: The Binomial Series Factory\nFind the first four nonzero terms of the Maclaurin series for:\n\n\\(\\displaystyle f(x)=(1+x)^{-2}\\)\n\\(\\displaystyle g(x)=(1+x)^{1/3}\\)\n\\(\\displaystyle h(x)=(1-2x)^{-1/2}\\)\n\nFor each function:\n\nIdentify the exponent \\(p\\).\nFind the coefficients.\nDetermine the radius of convergence."
-  },
-  {
-    "objectID": "classes/27/slides.html#constructing-new-taylor-series",
-    "href": "classes/27/slides.html#constructing-new-taylor-series",
-    "title": "Taylor Series",
-    "section": "Constructing New Taylor Series",
-    "text": "Constructing New Taylor Series\nSuppose\n\\[\nf(x)=\\sum_{n=0}^{\\infty}c_nx^n.\n\\]\nWe can replace \\(x\\) by another expression, such as \\(bx^m\\):\n\\[\n\\boxed{\nf(bx^m)=\n\\sum_{n=0}^{\\infty}c_nb^nx^{mn}\n}\n\\]\nImportant:\nThe resulting series is valid whenever the substituted expression lies in the interval where the original series represents \\(f\\)."
-  },
-  {
-    "objectID": "classes/27/slides.html#example-4-substitution-into-a-known-series",
-    "href": "classes/27/slides.html#example-4-substitution-into-a-known-series",
-    "title": "Taylor Series",
-    "section": "Example 4: Substitution into a Known Series",
-    "text": "Example 4: Substitution into a Known Series\nFind the Maclaurin series for\n\\[\nf(x)=e^{-x^2}.\n\\]\nStrategy:\n\nStart with the Maclaurin series for \\(e^x\\).\nReplace \\(x\\) with \\(-x^2\\).\nSimplify the general term.\nDetermine the radius of convergence."
-  },
-  {
-    "objectID": "classes/27/slides.html#example-5-substitution-into-a-known-series",
-    "href": "classes/27/slides.html#example-5-substitution-into-a-known-series",
-    "title": "Taylor Series",
-    "section": "Example 5: Substitution into a Known Series",
-    "text": "Example 5: Substitution into a Known Series\nFind a Maclaurin series representation for\n\\[\nf(x)=\\sin(x^2).\n\\]\nQuestions:\n\nWhat known series should we use?\nHow do the exponents change after substitution?\nWhat are the first four nonzero terms?\nWhat is the radius of convergence?"
+    "objectID": "classes/27/slides.html#substitution-in-taylor-series",
+    "href": "classes/27/slides.html#substitution-in-taylor-series",
+    "title": "Applications of Taylor Series",
+    "section": "Substitution in Taylor Series",
+    "text": "Substitution in Taylor Series\nSuppose\n\\[\nf(x)=\\sum_{n=0}^{\\infty}c_nx^n.\n\\]\nWe can replace \\(x\\) by another expression, such as \\(bx^m\\):\n\\[\nf(bx^m)=\n\\sum_{n=0}^{\\infty}c_nb^nx^{mn}\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
     "objectID": "classes/27/slides.html#differentiating-known-taylor-series",
     "href": "classes/27/slides.html#differentiating-known-taylor-series",
-    "title": "Taylor Series",
+    "title": "Applications of Taylor Series",
     "section": "Differentiating Known Taylor Series",
-    "text": "Differentiating Known Taylor Series\nRecall that\n\\[\nf(x)=\\sum_{n=0}^{\\infty}c_nx^n\n\\]\ncan be differentiated term by term inside its radius of convergence:\n\\[\n\\boxed{\nf'(x)=\n\\sum_{n=1}^{\\infty}nc_nx^{n-1}\n}\n\\]\nThe differentiated series has the same radius of convergence.\nQuestion:\nWhen would differentiation be easier than computing Taylor coefficients directly?"
+    "text": "Differentiating Known Taylor Series\nRecall that\n\\[\nf(x)=\\sum_{n=0}^{\\infty}c_nx^n\n\\]\ncan be differentiated term by term inside its radius of convergence:\n\\[\nf'(x)=\n\\sum_{n=1}^{\\infty}nc_nx^{n-1}\n\\]\nThe differentiated series has the same radius of convergence.",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
     "objectID": "classes/27/slides.html#example-6-differentiating-a-known-series",
     "href": "classes/27/slides.html#example-6-differentiating-a-known-series",
-    "title": "Taylor Series",
+    "title": "Applications of Taylor Series",
     "section": "Example 6: Differentiating a Known Series",
-    "text": "Example 6: Differentiating a Known Series\nUse the geometric series\n\\[\n\\frac{1}{1-x}=\n\\sum_{n=0}^{\\infty}x^n\n\\]\nto find a power series representation for\n\\[\nf(x)=\\frac{1}{(1-x)^3}.\n\\]\nStrategy:\n\nDifferentiate the geometric series.\nDifferentiate a second time.\nAdjust the constant factor.\nDetermine the interval of convergence."
+    "text": "Example 6: Differentiating a Known Series\nUse the geometric series\n\\[\n\\frac{1}{1-x}=\n\\sum_{n=0}^{\\infty}x^n\n\\]\nto find a power series representation for\n\\[\nf(x)=\\frac{1}{(1-x)^3}.\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
     "objectID": "classes/27/slides.html#integrating-known-taylor-series",
     "href": "classes/27/slides.html#integrating-known-taylor-series",
-    "title": "Taylor Series",
+    "title": "Applications of Taylor Series",
     "section": "Integrating Known Taylor Series",
-    "text": "Integrating Known Taylor Series\nRecall that a power series can be integrated term by term:\n\\[\n\\boxed{\n\\int\\sum_{n=0}^{\\infty}c_nx^n\\,dx\n=\nC+\\sum_{n=0}^{\\infty}\n\\frac{c_nx^{n+1}}{n+1}\n}\n\\]\nThis is valid inside the original radius of convergence.\nWhy is this useful?\nSome functions do not have antiderivatives that can be expressed using elementary functions.\nPower series give us another way to work with these integrals."
+    "text": "Integrating Known Taylor Series\nRecall that a power series can be integrated term by term:\n\\[\n\\int\\sum_{n=0}^{\\infty}c_nx^n\\,dx\n=\nC+\\sum_{n=0}^{\\infty}\n\\frac{c_nx^{n+1}}{n+1}\n\\]\nThis is valid inside the original radius of convergence.",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
+  },
+  {
+    "objectID": "classes/27/slides.html#example-integrating-e-x2",
+    "href": "classes/27/slides.html#example-integrating-e-x2",
+    "title": "Applications of Taylor Series",
+    "section": "Example: Integrating \\(e^{-x^2}\\)",
+    "text": "Example: Integrating \\(e^{-x^2}\\)\nFind \\(\\int e^{-x^2}\\,dx\\).\nRecall the Maclaurin series\n\\(e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}\\).\n\n\\[\n\\int e^{-x^2}\\,dx\n=x-\\frac{x^3}{3}+\\frac{x^5}{10}-\\frac{x^7}{42}+\\cdots+C\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
+  },
+  {
+    "objectID": "classes/27/slides.html#what-is-a-differential-equation",
+    "href": "classes/27/slides.html#what-is-a-differential-equation",
+    "title": "Applications of Taylor Series",
+    "section": "What Is a Differential Equation?",
+    "text": "What Is a Differential Equation?\nA differential equation is an equation involving an unknown function and one or more of its derivatives.\nFor example,\n\n\\(f'(x)=2x\\)\n\\(f'(x)=f(x)\\)\n\\(f''(x)=-f(x)\\)\n\nA solution is a function that makes the differential equation true.",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
+  },
+  {
+    "objectID": "classes/27/slides.html#familiar-functions-as-solutions-to-differential-equations",
+    "href": "classes/27/slides.html#familiar-functions-as-solutions-to-differential-equations",
+    "title": "Applications of Taylor Series",
+    "section": "Familiar Functions as Solutions to Differential Equations",
+    "text": "Familiar Functions as Solutions to Differential Equations\nMany familiar functions are solutions to differential equations.\n\nExponential function: \\(f(x)=e^x\\)\n\\(f'(x)=f(x)\\), with \\(f(0)=1\\)\nSine function: \\(f(x)=\\sin x\\)\n\\(f''(x)=-f(x)\\), with \\(f(0)=0\\) and \\(f'(0)=1\\)\nCosine function: \\(f(x)=\\cos x\\)\n\\(f''(x)=-f(x)\\), with \\(f(0)=1\\) and \\(f'(0)=0\\)\n\nKey idea: We can use power series to find solutions to differential equations, even when the solutions are not familiar functions.",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
     "objectID": "classes/27/slides.html#solving-differential-equations-with-power-series",
     "href": "classes/27/slides.html#solving-differential-equations-with-power-series",
-    "title": "Taylor Series",
+    "title": "Applications of Taylor Series",
     "section": "Solving Differential Equations with Power Series",
-    "text": "Solving Differential Equations with Power Series\nConsider a differential equation involving an unknown function \\(y(x)\\).\nSuppose its solution can be represented by\n\\[\n\\boxed{\ny(x)=\\sum_{n=0}^{\\infty}a_nx^n\n}\n\\]\nThen\n\\[\ny'(x)=\\sum_{n=1}^{\\infty}na_nx^{n-1}\n\\]\nand\n\\[\ny''(x)=\\sum_{n=2}^{\\infty}n(n-1)a_nx^{n-2}.\n\\]\nWe can substitute these series into the differential equation and determine the coefficients."
+    "text": "Solving Differential Equations with Power Series\nUse power series to find the function \\(f(x)\\) that satisfies\n\\[\ny''=xy\n\\]\nSo we want to find \\(f\\) so that \\(f''(x)=xf(x)\\)\nInital conditions: \\(f(0)=0\\) and \\(f'(x)=1\\).",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#strategy-power-series-solutions",
-    "href": "classes/27/slides.html#strategy-power-series-solutions",
-    "title": "Taylor Series",
-    "section": "Strategy: Power Series Solutions",
-    "text": "Strategy: Power Series Solutions\nTo solve a differential equation using a power series:\n\nAssume a solution of the form\n\\[\ny(x)=\\sum_{n=0}^{\\infty}a_nx^n.\n\\]\nDifferentiate the series as needed.\nSubstitute into the differential equation.\nRewrite using matching powers of \\(x\\).\nEquate coefficients and solve for the \\(a_n\\).\nUse initial conditions to determine unknown coefficients."
+    "objectID": "classes/27/slides.html#solving-using-power-series",
+    "href": "classes/27/slides.html#solving-using-power-series",
+    "title": "Applications of Taylor Series",
+    "section": "Solving using Power Series",
+    "text": "Solving using Power Series\nIf \\(f(x)= \\sum_{n=0}^\\infty a_n x^n\\), then\n\\[\nxf(x)=\\sum_{n=0}^\\infty a_n x^{n+1}\n\\]\n\\[\nf''(x)=\\sum_{n=2}^\\infty n(n-1)a_n x^{n-2}\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#example-7-a-power-series-solution",
-    "href": "classes/27/slides.html#example-7-a-power-series-solution",
-    "title": "Taylor Series",
-    "section": "Example 7: A Power Series Solution",
-    "text": "Example 7: A Power Series Solution\nUse power series to solve the initial-value problem\n\\[\ny'=y,\\qquad y(0)=1.\n\\]\nQuestions:\n\nWrite \\(y\\) and \\(y'\\) as power series.\nHow can we rewrite both series using powers of \\(x^n\\)?\nWhat equation relates \\(a_{n+1}\\) to \\(a_n\\)?\nWhat does the initial condition tell us?\nDo you recognize the resulting series?"
+    "objectID": "classes/27/slides.html#coeffient-of-xn",
+    "href": "classes/27/slides.html#coeffient-of-xn",
+    "title": "Applications of Taylor Series",
+    "section": "Coeffient of \\(x^n\\)",
+    "text": "Coeffient of \\(x^n\\)\nin \\(xf(x)\\), coefficient of \\(x^n\\) is \\(a_{n-1}\\)\nin \\(f''(x)\\), coefficient of \\(x^n\\) is \\((n+2)(n+1)a_{n+2}\\)\nso \\(a_{n-1}=(n+2)(n+1)a_{n+2}\\) or \\(a_{n+2}=\\frac{a_{n-1}}{(n+2)(n+1)}\\)",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#example-8-a-new-differential-equation",
-    "href": "classes/27/slides.html#example-8-a-new-differential-equation",
-    "title": "Taylor Series",
-    "section": "Example 8: A New Differential Equation",
-    "text": "Example 8: A New Differential Equation\nFind a power series solution for\n\\[\ny'=xy,\\qquad y(0)=1.\n\\]\nStrategy:\n\nAssume \\(y=\\sum_{n=0}^{\\infty}a_nx^n\\).\nFind the series for \\(y'\\) and \\(xy\\).\nMatch the coefficients of like powers.\nFind the first six coefficients.\nWrite the first several nonzero terms of \\(y(x)\\).\n\nCan you identify the function represented by this series?"
+    "objectID": "classes/27/slides.html#finding-the-coefficients-a_n",
+    "href": "classes/27/slides.html#finding-the-coefficients-a_n",
+    "title": "Applications of Taylor Series",
+    "section": "Finding the Coefficients \\(a_n\\)",
+    "text": "Finding the Coefficients \\(a_n\\)\nSince \\(a_2=0\\) and \\(a_{n+2}=\\frac{a_{n-1}}{(n+2)(n+1)}\\) for \\(n\\geq 1\\):\n\n\n\n\n\n\\(n\\)\n\\(a_n\\)\n\n\n\n\n\\(0\\)\n\\(a_0\\)\n\n\n\\(1\\)\n\\(a_1\\)\n\n\n\\(2\\)\n\\(0\\)\n\n\n\\(3\\)\n\\(\\frac{a_0}{6}\\)\n\n\n\\(4\\)\n\\(\\frac{a_1}{12}\\)\n\n\n\n\n\n\n\n\\(n\\)\n\\(a_n\\)\n\n\n\n\n\\(5\\)\n\\(0\\)\n\n\n\\(6\\)\n\\(\\frac{a_0}{180}\\)\n\n\n\\(7\\)\n\\(\\frac{a_1}{504}\\)\n\n\n\\(8\\)\n\\(0\\)\n\n\n\\(9\\)\n\\(\\frac{a_0}{12960}\\)\n\n\n\n\n\\(a_0\\) and \\(a_1\\) are arbitrary constants.",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#example-9-a-second-order-equation",
-    "href": "classes/27/slides.html#example-9-a-second-order-equation",
-    "title": "Taylor Series",
-    "section": "Example 9: A Second-Order Equation",
-    "text": "Example 9: A Second-Order Equation\nConsider Airy’s equation:\n\\[\ny''-xy=0.\n\\]\nSuppose\n\\[\ny(x)=\\sum_{n=0}^{\\infty}a_nx^n.\n\\]\nQuestions:\n\nWrite power series for \\(y''\\) and \\(xy\\).\nSubstitute into the differential equation.\nMatch coefficients of equal powers of \\(x\\).\nObtain a recurrence relation for the coefficients.\n\nWhat information would initial conditions provide?"
+    "objectID": "classes/27/slides.html#writing-the-power-series-solution",
+    "href": "classes/27/slides.html#writing-the-power-series-solution",
+    "title": "Applications of Taylor Series",
+    "section": "Writing the Power Series Solution",
+    "text": "Writing the Power Series Solution\nRecall that \\(f(x)=\\sum_{n=0}^{\\infty}a_nx^n\\).\nSubstituting the coefficients, the first six nonzero terms are\n\\[\nf(x)=a_0+a_1x+\\frac{a_0}{6}x^3+\\frac{a_1}{12}x^4+\\frac{a_0}{180}x^6+\\frac{a_1}{504}x^7+\\cdots\n\\]\nGrouping terms involving \\(a_0\\) and \\(a_1\\) gives\n\\[\nf(x)=a_0\\left(1+\\frac{x^3}{6}+\\frac{x^6}{180}+\\cdots\\right)+a_1\\left(x+\\frac{x^4}{12}+\\frac{x^7}{504}+\\cdots\\right)\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#evaluating-nonelementary-integrals",
-    "href": "classes/27/slides.html#evaluating-nonelementary-integrals",
-    "title": "Taylor Series",
-    "section": "Evaluating Nonelementary Integrals",
-    "text": "Evaluating Nonelementary Integrals\nSome functions have antiderivatives that cannot be expressed in terms of elementary functions.\nFor example,\n\\[\n\\int e^{-x^2}\\,dx.\n\\]\nOur usual integration techniques do not produce an elementary antiderivative.\nAlternative approach:\n\nRepresent the integrand as a power series.\nIntegrate term by term.\nUse a finite number of terms to approximate a definite integral."
+    "objectID": "classes/27/slides.html#particular-solution",
+    "href": "classes/27/slides.html#particular-solution",
+    "title": "Applications of Taylor Series",
+    "section": "Particular Solution",
+    "text": "Particular Solution\nI want a solution where \\(f(0)=0\\) and \\(f'(x)=1\\), so \\(a_0=0\\) and \\(a_1=1\\).\nso \\(f(x)=x+\\frac{x^4}{12}+\\frac{x^7}{504}+\\cdots\\)\nHow good is the approximation of \\(f(x)\\approx x+\\frac{x^4}{12}+\\frac{x^7}{504}\\) around 0?",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#example-10-integrating-a-taylor-series",
-    "href": "classes/27/slides.html#example-10-integrating-a-taylor-series",
-    "title": "Taylor Series",
-    "section": "Example 10: Integrating a Taylor Series",
-    "text": "Example 10: Integrating a Taylor Series\nFind a power series representation for\n\\[\n\\int e^{-x^2}\\,dx.\n\\]\nStrategy:\n\nStart with\n\\[\ne^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!}.\n\\]\nReplace \\(x\\) with \\(-x^2\\).\nIntegrate the resulting series term by term.\nWrite the answer using sigma notation."
+    "objectID": "classes/27/slides.html#error-estimate-taylors-remainder-theorem",
+    "href": "classes/27/slides.html#error-estimate-taylors-remainder-theorem",
+    "title": "Applications of Taylor Series",
+    "section": "Error Estimate: Taylor’s Remainder Theorem",
+    "text": "Error Estimate: Taylor’s Remainder Theorem\nOur approximation is\n\\(P_9(x)=x+\\frac{x^4}{12}+\\frac{x^7}{504}\\)\nTaylor’s Remainder Theorem says\n\\(|f(x)-P_9(x)|\\leq \\frac{M}{10!}|x|^{10}\\)\nwhere \\(|f^{(10)}(t)|\\leq M\\) for all \\(t\\) between \\(0\\) and \\(x\\).\nSince \\(10!=3,628,800\\), we have\n\\[\n|f(x)-P_9(x)|\\leq \\frac{M}{3,628,800}|x|^{10}\n\\]",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
-    "objectID": "classes/27/slides.html#example-11-approximating-a-definite-integral",
-    "href": "classes/27/slides.html#example-11-approximating-a-definite-integral",
-    "title": "Taylor Series",
-    "section": "Example 11: Approximating a Definite Integral",
-    "text": "Example 11: Approximating a Definite Integral\nUse a Maclaurin series to approximate\n\\[\n\\int_0^{1/2}e^{-x^2}\\,dx.\n\\]\nQuestions:\n\nWhat is the Maclaurin series for \\(e^{-x^2}\\)?\nWhat series results from integrating term by term?\nWhat approximation do the first four terms give?\nHow can we bound the error using the Alternating Series Estimation Theorem?"
-  },
-  {
-    "objectID": "classes/27/slides.html#error-in-a-series-approximation",
-    "href": "classes/27/slides.html#error-in-a-series-approximation",
-    "title": "Taylor Series",
-    "section": "Error in a Series Approximation",
-    "text": "Error in a Series Approximation\nSuppose\n\\[\nS=\\sum_{n=0}^{\\infty}(-1)^nb_n\n\\]\nis an alternating series with \\(b_n&gt;0\\), decreasing to zero.\nIf we approximate using the partial sum\n\\[\nS_N=\\sum_{n=0}^{N}(-1)^nb_n,\n\\]\nthen\n\\[\n\\boxed{\n|S-S_N|\\leq b_{N+1}\n}\n\\]\nThe error is at most the magnitude of the first omitted term.\nImportant: We must verify the conditions of the Alternating Series Estimation Theorem."
-  },
-  {
-    "objectID": "classes/27/slides.html#example-12-accuracy-of-an-integral-approximation",
-    "href": "classes/27/slides.html#example-12-accuracy-of-an-integral-approximation",
-    "title": "Taylor Series",
-    "section": "Example 12: Accuracy of an Integral Approximation",
-    "text": "Example 12: Accuracy of an Integral Approximation\nConsider\n\\[\nI=\\int_0^{1}e^{-x^2}\\,dx.\n\\]\nUse the power series for \\(e^{-x^2}\\) to determine how many terms are needed to approximate \\(I\\) with error less than\n\\[\n10^{-5}.\n\\]\nQuestions:\n\nWhat is the general term of the integrated series?\nDoes the resulting numerical series satisfy the alternating series conditions?\nHow many terms guarantee the required accuracy?"
-  },
-  {
-    "objectID": "classes/27/slides.html#application-probability",
-    "href": "classes/27/slides.html#application-probability",
-    "title": "Taylor Series",
-    "section": "Application: Probability",
-    "text": "Application: Probability\nThe standard normal density function is\n\\[\n\\phi(x)=\n\\frac{1}{\\sqrt{2\\pi}}e^{-x^2/2}.\n\\]\nFor a standard normal random variable \\(Z\\),\n\\[\nP(a\\leq Z\\leq b)\n=\n\\frac{1}{\\sqrt{2\\pi}}\n\\int_a^b e^{-x^2/2}\\,dx.\n\\]\nBecause the antiderivative is nonelementary, we can use a power series to approximate this probability.\nQuestion:\nHow could we obtain a series for \\(e^{-x^2/2}\\)?"
-  },
-  {
-    "objectID": "classes/27/slides.html#activity-the-taylor-series-toolbox",
-    "href": "classes/27/slides.html#activity-the-taylor-series-toolbox",
-    "title": "Taylor Series",
-    "section": "Activity: The Taylor Series Toolbox",
-    "text": "Activity: The Taylor Series Toolbox\nWork in groups to solve the following problems.\nPart A: Constructing a Series\nFind the first four nonzero terms of the Maclaurin series for\n\\[\nf(x)=e^{-2x^2}.\n\\]\nPart B: Integrating a Series\nUse your result to approximate\n\\[\n\\int_0^{1/2}e^{-2x^2}\\,dx.\n\\]\nPart C: Error\nDetermine an upper bound on the error from using the first four terms."
-  },
-  {
-    "objectID": "classes/27/slides.html#summary-working-with-taylor-series",
-    "href": "classes/27/slides.html#summary-working-with-taylor-series",
-    "title": "Taylor Series",
-    "section": "Summary: Working with Taylor Series",
-    "text": "Summary: Working with Taylor Series\nWe can use known Taylor series to construct new representations through:\n\nThe binomial series\nSubstitution and algebra\nTerm-by-term differentiation\nTerm-by-term integration\n\nWe can also use power series to:\n\nFind solutions to differential equations.\nApproximate nonelementary integrals.\nEstimate approximation errors.\n\nPower series extend the techniques available to us beyond elementary algebra and integration."
-  },
-  {
-    "objectID": "classes/27/slides.html#exit-ticket",
-    "href": "classes/27/slides.html#exit-ticket",
-    "title": "Taylor Series",
-    "section": "Exit Ticket",
-    "text": "Exit Ticket\n\nFind the first four nonzero terms of the binomial series for\n\\[\nf(x)=\\frac{1}{\\sqrt{1-x}}.\n\\]\nFind a power series representation for\n\\[\n\\int e^{-x^2}\\,dx.\n\\]\nUse the first three nonzero terms to approximate\n\\[\n\\int_0^{1/2}e^{-x^2}\\,dx.\n\\]\nExplain how a power series can be used to solve a differential equation."
+    "objectID": "classes/27/slides.html#how-good-is-this-estimate",
+    "href": "classes/27/slides.html#how-good-is-this-estimate",
+    "title": "Applications of Taylor Series",
+    "section": "How good is this estimate?",
+    "text": "How good is this estimate?\nWe can use the differential equation to show \\(M\\le 302\\) on \\([-1,1]\\).\nUsing \\(M=302\\) and \\(|x|\\leq 1\\),\n\\[\n|f(x)-P_9(x)|\\leq \\frac{302}{10!}\n\\approx 0.00008322\n\\]\nSince \\(0.00008322 &lt; 0.0001\\),\nOur approximation has an error less than \\(0.0001\\) everywhere on \\([-1,1]\\).**\nSo we have 3-decimal-place absolute accuracy.",
+    "crumbs": [
+      "Class Material",
+      "Applications of Taylor Series"
+    ]
   },
   {
     "objectID": "grading/course-learning-targets.html",
