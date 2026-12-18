@@ -17,11 +17,11 @@ To successfully learn the Calculus, you need to demonstrate that you understand 
 
 - **A**: Applications of integration  
 - **I**: Fundamental Concepts and Techniques in Integration
-- **N**: Numerican Integration
 - **S**: Sequences and Series
-- **P**: Power Series 
+- **P**: Power Series
+- **LB**: Learning Behaviors
 
-Each of these groups are described in detail below. Learning Targets whose abbreviations are marked with a \* are Supplemental Learning Targets. The Learning Targets with an 'MP' in their abbreviation are Mathematical Practice Learning Targets. The rest are Core Learning Targets. Your grade in the course will be calcualted, primarily, from the number and type of learning targets you master.
+Each of these groups are described in detail below. Learning Targets whose abbreviations are marked with a \* are Supplemental Learning Targets. The rest are Core Learning Targets. Your grade in the course will be calcualted, primarily, from the number and type of learning targets you master.
 
 
 ## (A) Applications of integration
@@ -115,24 +115,14 @@ We can't let computer algebra systems, like SageMath, have all the fun. We need 
 - I can use a computer to check the result of using partial fraction decomposition to evaluate a (definite or indefinite) integral.
 - I understand how partial fraction decomposition naturally leads (in some cases) to use u-substitution or trigonometric substituion. 
 
+**I5** \* : Numerical methods for approximating definite integrals.
 
-
-## (N) What do we do when we can't compute an antiderivative?
-
-When we can't use the Fundamental Theorem of Calculus to calculate definite integral of a function, we use numerial methods.
-
-**N1**: What it means for definite integral of continuous integrand on a closed interval to be approximated by a numerical method.
- 
 - I can recognize problematic integrands (i.e., those which do not have an antiderivative that can be expressed in terms of elementary functions).
 - I understand that numerical integration will always give an approximate answer.
 - I understand what error is in the context of numerical integration.
 - I know the left and right endpoint methods for numerical approximation of a definite 2 I know the midpoint, trapezoid, and Simpson's methods for numerical approximation.
 
-**N2**: Bounded functions and bounding error in numerical methods.
 
-- I know why a continuous function on a closed and bounded set has an upper and lower 2 I can find a bound for a differentiable function using differentiation.
-- I can find a bound for a function using a process of successive approximation. 
-- I know how to find the error bound formulas for the numerical integration methods: 2 I know how to use the error bound formulas to determine the minimum number of
 
 ## (S) Sequences and Series
 
@@ -183,3 +173,16 @@ We will apply the principles learned in our study of sequences and series of rea
 - I can use a power series to calculate an antiderivative of functions and find approximate values of definite integrals.
 - I know the error bound theorem for power series and how to use it. 
 
+
+
+## (LB) Learning Behaviors
+
+Learning requires practice and time on task. 
+
+**LB1** \* : Attendance and participation in class.
+
+- Attend at least 80% of class meetings.
+
+**LB2** \* : Homework completion and submission.
+
+- Complete at least 80% of the homework assignments and submit them on time.

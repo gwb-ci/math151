@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,13 +12,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-158031087360bce0ff56dc785ce39e06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -75,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -335,9 +332,9 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#a-applications-of-integration" id="toc-a-applications-of-integration" class="nav-link" data-scroll-target="#a-applications-of-integration">(A) Applications of integration</a></li>
   <li><a href="#i-fundamental-concepts-and-techniques-in-integration" id="toc-i-fundamental-concepts-and-techniques-in-integration" class="nav-link" data-scroll-target="#i-fundamental-concepts-and-techniques-in-integration">(I) Fundamental Concepts and Techniques in Integration</a></li>
-  <li><a href="#n-numerical-methods" id="toc-n-numerical-methods" class="nav-link" data-scroll-target="#n-numerical-methods">(N) Numerical Methods</a></li>
   <li><a href="#s-sequences-and-series" id="toc-s-sequences-and-series" class="nav-link" data-scroll-target="#s-sequences-and-series">(S) Sequences and Series</a></li>
   <li><a href="#p-power-series" id="toc-p-power-series" class="nav-link" data-scroll-target="#p-power-series">(P) Power Series</a></li>
+  <li><a href="#lb-learning-behaviors" id="toc-lb-learning-behaviors" class="nav-link" data-scroll-target="#lb-learning-behaviors">(LB) Learning Behaviors</a></li>
   </ul></li>
   <li><a href="#homework-and-attendence" id="toc-homework-and-attendence" class="nav-link" data-scroll-target="#homework-and-attendence">Homework and Attendence</a></li>
   <li><a href="#demonstrating-mastery" id="toc-demonstrating-mastery" class="nav-link" data-scroll-target="#demonstrating-mastery">Demonstrating Mastery</a></li>
@@ -382,8 +379,8 @@ window.Quarto = {
 </li>
 <li><strong>I</strong>: Fundamental Concepts and Techniques in Integration</li>
 <li><strong>S</strong>: Sequences and Series</li>
-<li><del><strong>N</strong>: Numerical Methods</del></li>
 <li><strong>P</strong>: Power Series</li>
+<li><strong>LB</strong>: Learning Behaviors</li>
 </ul>
 <p>Each of these groups are described in detail below. Learning Targets whose abbreviations are marked with a * are Supplemental Learning Targets. The Learning Targets with an ‘MP’ in their abbreviation are Mathematical Practice Learning Targets. The rest are Core Learning Targets. Your grade in the course will be calcualted, primarily, from the number and type of learning targets you master.</p>
 <section id="a-applications-of-integration" class="level3">
@@ -407,14 +404,7 @@ window.Quarto = {
 <li><strong>I2</strong>: Integration using trigonometric substitutions and identities</li>
 <li><strong>I3</strong>: Improper integrals</li>
 <li><strong>I4</strong> * : Integrating rational functions using the technique of partial fraction decomposition.</li>
-</ul>
-</section>
-<section id="n-numerical-methods" class="level3">
-<h3 class="anchored" data-anchor-id="n-numerical-methods">(N) Numerical Methods</h3>
-<p>What do we do when we can’t compute an antiderivative? When we can’t use the Fundamental Theorem of Calculus to calculate definite integral of a function, we use numerial methods.</p>
-<ul>
-<li><del><strong>N1</strong>: What it means for definite integral of continuous integrand on a closed interval to be approximated by a numerical method.</del></li>
-<li><del><strong>N2</strong>: Bounded functions and bounding errors</del></li>
+<li><strong>I5</strong> * : Numerical methods for approximating definite integrals.</li>
 </ul>
 </section>
 <section id="s-sequences-and-series" class="level3">
@@ -434,30 +424,32 @@ window.Quarto = {
 <li><strong>P2</strong> * : Taylor series, Maclaurin series, and approximations.</li>
 </ul>
 </section>
+<section id="lb-learning-behaviors" class="level3">
+<h3 class="anchored" data-anchor-id="lb-learning-behaviors">(LB) Learning Behaviors</h3>
+<p>Learning requires practice and time on task.</p>
+<ul>
+<li><strong>LB1</strong> * : Attendance and participation in class.</li>
+<li><strong>LB2</strong> * : Homework completion and submission.</li>
+</ul>
+</section>
 </section>
 <section id="homework-and-attendence" class="level2">
 <h2 class="anchored" data-anchor-id="homework-and-attendence">Homework and Attendence</h2>
-<p>There will be weekly homework assignments. Homework assignments are submitted via CI Learn be graded for completion. Attendance will be taken at the beginning of each class. You are expected to attend class and participate in class discussions. If you miss a class, it is your responsibility to get notes from a classmate and to ask questions about anything you do not understand. Homework and attendance scores will be used to determine if a + or - is warrented on your final course grade. If you submit at least 90% of the homework assignments and attend at least 90% of the classes, you will earn a + on your final course grade. If you submit less than 70% of the homework assignments or attend less than 70% of the classes, you will earn a - on your final course grade.</p>
+<p>There will be weekly homework assignments. Homework assignments are submitted via CI Learn be graded for completion. Attendance will be taken at the beginning of each class. You are expected to attend class and participate in class discussions. If you miss a class, it is your responsibility to get notes from a classmate and to ask questions about anything you do not understand. Homework and attendance scores will be used to determine if a + or - is warrented on your final course grade.</p>
 </section>
 <section id="demonstrating-mastery" class="level2">
 <h2 class="anchored" data-anchor-id="demonstrating-mastery">Demonstrating Mastery</h2>
 <p>Every other week, a Learning Target Quizzes will be administered in class. Your work on those quizzes will be the evidence I use to decide if you’ve mastered the concepts and techniques of that Learning Target.</p>
-<p>On Thursday, of week 3, 5, 7, 9 ,11, and 13, I will dedicate 1 hour of class to take a Learning Target Quiz during class time. I expect you to be prepared to take a quiz at that time. This is how the quiz process works.</p>
-<p>When you take a quiz, I expect you not to use any resources other than those that are in your mind and memory. With the exception of the quizzed over Numerical Integration (which require a computer tool to assist with complex calcualtions), you may not use notes or other resources, written or online, when taking a quiz. When I assess your work, I will give you written comments. I do not award points for quizzes. Instead I will assess your work based on the evidence it provides me that you have learned the material on the quiz. I convey my assessment using an ESPN score:</p>
+<p>As scheduled on the syllabus, I will dedicate 1 hour of class to take a Learning Target Quiz during class time. I expect you to be prepared to take a quiz at that time. This is how the quiz process works.</p>
+<p>When you take a quiz, I expect you not to use any resources other than those that are in your mind and memory. With the exception of the quizzed over Numerical Integration (which require a computer tool to assist with complex calcualtions), you may not use notes or other resources, written or online, when taking a quiz. When I assess your work, I will give you written comments. I do not award points for quizzes. Instead I will assess your work based on the evidence it provides me that you have learned the material on the quiz. I will convey my assessment using an ESPN score:</p>
 <ul>
 <li><strong>E</strong>: Excellent evidence of mastery</li>
 <li><strong>S</strong>: Sufficient evidence of mastery</li>
 <li><strong>P</strong>: Evidence of progress toward mastery</li>
 <li><strong>N</strong>: No evidence of understanding</li>
 </ul>
-<p>Work on a Learning Target Quiz earns an ‘E’ if I think I could share with the class as exemplary and worthy of emulation by other students. Work on a Learning Target Quiz earns an ‘S’ if I think your work is evidence of your mastery of the material. Both marks allow you to move on to the next learning target. If on a Learning Target Quiz some work is at mastery level but other work shows there are enough ideas or techniques you have not mastered, the quiz will earn an ‘P’. A student will need to retake that quiz to demonstrate mastery. If you qui shows no evidence of learning, the quiz will be marked with an ‘N’.</p>
-<p>Whenever someone turns in a quiz, there is a chance that I will ask them to explain one or more answer in a face-to-face appointment. This is one way I incorporates oral quizzes into the course. What if you earn a ‘P’ or an ‘N’ on a quiz? You can retake it provided you take steps to solidify your knowledge of the material in the learning target. At minimum, you need to do the following.</p>
-<ol type="1">
-<li><p>Quiz corrections. On separate paper, write up a correct solution to each problem you missed. Your solution must be absolutely correct and clear. You are welcome to consult with your instructor before turning your corrections in.</p></li>
-<li><p>Learning reflections. Include as part of your quiz corrections a short reflective statement (50-250 words) on the gaps in understanding the quiz helped you identify and what you did to solidify your understanding of the learning target. Your reflection should include at least one affirmative and detailed statement of your new understanding. For example, if your solution to a question on using u-substitution to calculate a definite integral was incorrect, your reflection might say, “It is now clear to me that when using u-substitution to calculate a definite integral, I should update the limits of integration to reflect new values associated with my new variable.”</p></li>
-<li><p>If you earned an ‘N’ on the quiz, you must do the above. In addition, for each question on the quiz that you did not do correctly, you must find a similar problem in the textbook (give its number and the page number on which it appears) and solve it. This question and solution should be included with your quiz corrections. The solution for each ‘additional problem’ should appear immediately after the corrected solution to the quiz problem that it resembles.</p></li>
-</ol>
-<p>As soon as you complete the above and I do a quick review, you may retake the quiz.</p>
+<p>Work on a Learning Target Quiz earns an ‘E’ if I think I could share with the class as exemplary and worthy of emulation by other students. Work on a Learning Target Quiz earns an ‘S’ if I think your work is evidence of your mastery of the material. Both marks allow you to move on to the next learning target. If on a Learning Target Quiz some work is at mastery level but other work shows there are enough ideas or techniques you have not mastered, the quiz will earn an ‘P’. A student will need to retake that quiz to demonstrate mastery. If you quiz shows no evidence of learning, the quiz will be marked with an ‘N’.</p>
+<p>Whenever someone turns in a quiz, there is a chance that I will ask them to explain one or more answer in a face-to-face appointment. This is one way I incorporates oral quizzes into the course. What if you earn a ‘P’ or an ‘N’ on a quiz? You can retake it provided you take steps to solidify your knowledge of the material in the learning target.</p>
 </section>
 <section id="sec-grading-targets" class="level2">
 <h2 class="anchored" data-anchor-id="sec-grading-targets">Grading</h2>
@@ -472,32 +464,32 @@ window.Quarto = {
 <p>You will demonstrate your understanding of Learning Targeets through weekly or biweekly in-class quizzes (which you may retake without penalty, see below), in-class midterm exams, and the final. These assessments will focus on Core and Supplementary Learning Targets. Your work on these assessments will be evaluated on a Satisfactory/Unsatisfactory basis and will be returned to you with comments aimed at helping your improve your understanding.</p>
 <p>To succeed in this course, you will need to demonstrate to me that you understand a significant subset of this course’s 18 Learning Targets. These learning targets consist of</p>
 <ul>
-<li><del>12</del> 10 Core Learning Targets, and</li>
-<li>6 Supplementary Learning Targets</li>
+<li>10 Core Learning Targets, and</li>
+<li>9 Supplementary Learning Targets</li>
 </ul>
 <p>To pass the class you need to:</p>
 <ol type="1">
-<li>Demonstrate mastery on <del>5</del> 4 Core Learning Targets one from each of the areas A, I, <del>N</del>, S, and P, and</li>
+<li>Demonstrate mastery on 4 Core Learning Targets one from each of the areas A, I, S, and P, and</li>
 <li>Complete the Final Exam with a score of S on at least 2 of the 6 final exam learning targets.</li>
 </ol>
 <p>To earn an C you need to:</p>
 <ol type="1">
 <li>Meet the requirements for passing the class, and</li>
-<li>Demonstrate mastery on at least <del>8</del> 6 Core Learning Targets.<br>
+<li>Demonstrate mastery on at least 6 Core Learning Targets.<br>
 </li>
-<li>demonstrate mastery on at least 1 Supplementary Learning Targets.</li>
+<li>demonstrate mastery on at least 3 Supplementary Learning Targets.</li>
 </ol>
 <p>To earn an B you need to:</p>
 <ol type="1">
 <li>Meet the requirements for passing the class, and</li>
-<li>Demonstrate mastery on at least <del>10</del> 8 Core Learning Targets.</li>
-<li>demonstrate mastery on at least 3 Supplementary Learning Targets.</li>
+<li>Demonstrate mastery on at least 8 Core Learning Targets.</li>
+<li>demonstrate mastery on at least 5 Supplementary Learning Targets.</li>
 </ol>
 <p>To earn an A you need to:</p>
 <ol type="1">
 <li>Meet the requirements for passing the class, and</li>
-<li>Demonstrate mastery on all <del>12</del> 10 Core Learning Targets.</li>
-<li>demonstrate mastery on at least 5 Supplementary Learning Targets.</li>
+<li>Demonstrate mastery on all 10 Core Learning Targets.</li>
+<li>demonstrate mastery on at least 7 Supplementary Learning Targets.</li>
 </ol>
 <section id="final-exam" class="level3">
 <h3 class="anchored" data-anchor-id="final-exam">Final Exam</h3>

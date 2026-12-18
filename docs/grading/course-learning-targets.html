@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.9.37">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,13 +12,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,10 +39,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-445b8638c3d06994fee0907d791121c4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-158031087360bce0ff56dc785ce39e06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -75,7 +72,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -333,9 +330,9 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#a-applications-of-integration" id="toc-a-applications-of-integration" class="nav-link" data-scroll-target="#a-applications-of-integration">(A) Applications of integration</a></li>
   <li><a href="#i-fundamental-concepts-and-techniques-in-integration" id="toc-i-fundamental-concepts-and-techniques-in-integration" class="nav-link" data-scroll-target="#i-fundamental-concepts-and-techniques-in-integration">(I) Fundamental Concepts and Techniques in Integration</a></li>
-  <li><a href="#n-what-do-we-do-when-we-cant-compute-an-antiderivative" id="toc-n-what-do-we-do-when-we-cant-compute-an-antiderivative" class="nav-link" data-scroll-target="#n-what-do-we-do-when-we-cant-compute-an-antiderivative">(N) What do we do when we can’t compute an antiderivative?</a></li>
   <li><a href="#s-sequences-and-series" id="toc-s-sequences-and-series" class="nav-link" data-scroll-target="#s-sequences-and-series">(S) Sequences and Series</a></li>
   <li><a href="#p-power-series" id="toc-p-power-series" class="nav-link" data-scroll-target="#p-power-series">(P) Power Series</a></li>
+  <li><a href="#lb-learning-behaviors" id="toc-lb-learning-behaviors" class="nav-link" data-scroll-target="#lb-learning-behaviors">(LB) Learning Behaviors</a></li>
   </ul></li>
   </ul>
 <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="course-learning-targets.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
@@ -369,11 +366,11 @@ window.Quarto = {
 <li><strong>A</strong>: Applications of integration<br>
 </li>
 <li><strong>I</strong>: Fundamental Concepts and Techniques in Integration</li>
-<li><strong>N</strong>: Numerican Integration</li>
 <li><strong>S</strong>: Sequences and Series</li>
 <li><strong>P</strong>: Power Series</li>
+<li><strong>LB</strong>: Learning Behaviors</li>
 </ul>
-<p>Each of these groups are described in detail below. Learning Targets whose abbreviations are marked with a * are Supplemental Learning Targets. The Learning Targets with an ‘MP’ in their abbreviation are Mathematical Practice Learning Targets. The rest are Core Learning Targets. Your grade in the course will be calcualted, primarily, from the number and type of learning targets you master.</p>
+<p>Each of these groups are described in detail below. Learning Targets whose abbreviations are marked with a * are Supplemental Learning Targets. The rest are Core Learning Targets. Your grade in the course will be calcualted, primarily, from the number and type of learning targets you master.</p>
 <section id="a-applications-of-integration" class="level2">
 <h2 class="anchored" data-anchor-id="a-applications-of-integration">(A) Applications of integration</h2>
 <p>Newton and Leibniz are immortal because the mathematics they discovered (i.e., the Calculus) can be used to tell us so much about the world. In this section, we learn how to use the concept of the definite integral to create formulas that tell us other things. Just like using the sum or rectangular areas to approximate the area under a curve, all derivations use the ‘cut-up-and-add-up’ approach that starts with approximating the phenomena under investigation and then pass to a limit to get a definite integral. The student needs to know how to do derive some such definite integral formulas and needs to know how to use many others. We also flirt with infinity for the first time by learning about improper integrals.</p>
@@ -463,22 +460,12 @@ window.Quarto = {
 <li>I can use a computer to check the result of using partial fraction decomposition to evaluate a (definite or indefinite) integral.</li>
 <li>I understand how partial fraction decomposition naturally leads (in some cases) to use u-substitution or trigonometric substituion.</li>
 </ul>
-</section>
-<section id="n-what-do-we-do-when-we-cant-compute-an-antiderivative" class="level2">
-<h2 class="anchored" data-anchor-id="n-what-do-we-do-when-we-cant-compute-an-antiderivative">(N) What do we do when we can’t compute an antiderivative?</h2>
-<p>When we can’t use the Fundamental Theorem of Calculus to calculate definite integral of a function, we use numerial methods.</p>
-<p><strong>N1</strong>: What it means for definite integral of continuous integrand on a closed interval to be approximated by a numerical method.</p>
+<p><strong>I5</strong> * : Numerical methods for approximating definite integrals.</p>
 <ul>
 <li>I can recognize problematic integrands (i.e., those which do not have an antiderivative that can be expressed in terms of elementary functions).</li>
 <li>I understand that numerical integration will always give an approximate answer.</li>
 <li>I understand what error is in the context of numerical integration.</li>
 <li>I know the left and right endpoint methods for numerical approximation of a definite 2 I know the midpoint, trapezoid, and Simpson’s methods for numerical approximation.</li>
-</ul>
-<p><strong>N2</strong>: Bounded functions and bounding error in numerical methods.</p>
-<ul>
-<li>I know why a continuous function on a closed and bounded set has an upper and lower 2 I can find a bound for a differentiable function using differentiation.</li>
-<li>I can find a bound for a function using a process of successive approximation.</li>
-<li>I know how to find the error bound formulas for the numerical integration methods: 2 I know how to use the error bound formulas to determine the minimum number of</li>
 </ul>
 </section>
 <section id="s-sequences-and-series" class="level2">
@@ -528,6 +515,18 @@ window.Quarto = {
 <li>I know when a function has a power series representation.</li>
 <li>I can use a power series to calculate an antiderivative of functions and find approximate values of definite integrals.</li>
 <li>I know the error bound theorem for power series and how to use it.</li>
+</ul>
+</section>
+<section id="lb-learning-behaviors" class="level2">
+<h2 class="anchored" data-anchor-id="lb-learning-behaviors">(LB) Learning Behaviors</h2>
+<p>Learning requires practice and time on task.</p>
+<p><strong>LB1</strong> * : Attendance and participation in class.</p>
+<ul>
+<li>Attend at least 80% of class meetings.</li>
+</ul>
+<p><strong>LB2</strong> * : Homework completion and submission.</p>
+<ul>
+<li>Complete at least 80% of the homework assignments and submit them on time.</li>
 </ul>
 
 
